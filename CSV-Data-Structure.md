@@ -4,19 +4,19 @@
 
 ### settlements.csv  
 
-Column | Data Structure | Description
----|---|---  
-[0] | int | Unique ID, equivalent to primary list index  
-[1] | string | Name
-[2] | int a;int b;...;int n | Connecting roads by id
+Column | Data Structure | Description | Access
+---|---|---|---
+[0] | int | Unique ID, equivalent to primary list index | Universal 
+[1] | string | Name | Game
+[2] | int a;int b;...;int n | Connecting roads by id | Game
 
 ***
 
 ### roads.csv  
 
-Column | Data Structure | Description
----|---|---  
-[0] | int | Unique ID  
-[1] | string | Name  
-[2] | int a;int b | Road connects settlement id a to id b  
-[3] | int | Length, km
+Column | Data Structure | Description | Access
+---|---|---|--- 
+[0] | int | Unique ID | Universal
+[1] | string | Name | Game
+[2] | int a;int b | Road connects settlement id a to id b | Game
+[3] | int | Length, km | Game
