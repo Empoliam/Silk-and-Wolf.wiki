@@ -20,3 +20,11 @@ For all other professions, move departure closer to midday with respect to confi
 `(((1-c)/3)(12 - 4cos((π x) / 182 + (5π) / 91)))/24`  
 _Where c is confidence, a double between 0 and 1._  
 _Where x is Time.daysCount_  
+
+***  
+
+**Current final departure time calculation is given by:**  
+`((2cos((π x) / 182 + (5π) / 91) + 6)/24) + i((12 - 4cos((π x) / 182 + (5π) / 91))/24) + (1-i)((((1-c)/3)(12 - 4cos((π x) / 182 + (5π) / 91)))/24)`  
+_Where x is Time.daysCount_  
+_Where c is confidence_  
+_Where i is illegitimate flag, 0 or 1_  
