@@ -9,11 +9,14 @@ _Where x is Time.daysCount_
 
 **Occupations**  
 
-The default modifier for an NPC of a frequently travelling occupation, such as a shephard, has +0.0 modifier. This means that their departure patterns follow sunrise throughout the year.
+The default modifier for an NPC of a frequently travelling occupation, such as a shephard, is +0.0. This means that their departure patterns follow sunrise throughout the year. This is, for now, independant of confidence, but not of illegitimacy.
 
 For illegitimate professions, a variable modifier is applied to synchronize their departure with the setting sun. this variable modifier is given by:  
 `(12 - 4cos((π x) / 182 + (5π) / 91))/24`  
 _Where x is Time.daysCount_  
 Criminals do not give a damn about the weather
 
-For all other professions, 
+For all other professions, move departure closer to midday with respect to confidence, **an as of yet uncalculated variable that accounts for combat capabilities, party size, and other stuff. DEFINITELY UPDATE THIS WHEN IT'S ACTUALLY IMPLEMENTED.** Confidence modifier is given by:   
+`(((1-c)/3)(12 - 4cos((π x) / 182 + (5π) / 91)))/24`  
+_Where c is confidence, a double between 0 and 1._  
+_Where x is Time.daysCount_  
