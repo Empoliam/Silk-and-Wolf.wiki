@@ -28,3 +28,4 @@ _Where x is Time.daysCount_
 _Where x is Time.daysCount_  
 _Where c is confidence_  
 _Where i is illegitimate flag, 0 or 1_  
+![](https://i.imgur.com/jmn6kSZ.png)
