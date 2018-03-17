@@ -24,8 +24,7 @@ _Where x is Time.daysCount_
 ***  
 
 **Current final departure time calculation is given by:**  
-`((2cos((π x) / 182 + (5π) / 91) + 6)/24) + i((12 - 4cos((π x) / 182 + (5π) / 91))/24) + (1-i)((((1-c)/3)(12 - 4cos((π x) / 182 + (5π) / 91)))/23)`  
+`((2cos((π x) / 182 + (5π) / 91) + 6)/23) + i((12 - 4cos((π x) / 182 + (5π) / 91))/23) + (1-i)((((1-c)/3)(12 - 4cos((π x) / 182 + (5π) / 91)))/23)`  
 _Where x is Time.daysCount_  
 _Where c is confidence_  
 _Where i is illegitimate flag, 0 or 1_  
-![](https://i.imgur.com/jmn6kSZ.png)
