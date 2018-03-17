@@ -1,10 +1,15 @@
 The hour of departure, X of any given NPC is modelled as follows:  
 ``X~B(23,p)``
 
-Where p is dynamically calculated
+Where p is dynamically calculated  
+
+For the following formulae:  
+_x is Time.daysCount_  
+_c is confidence_  
+_i is illegitimate flag, 0 or 1_ 
 
 **For any NPC, the base p value is given by:**  
-`(2cos((π x) / 182 + (5π) / 91) + 6)/23`  
+`(2cos((πx) / 182 + (5π) / 91) + 6 + 1 - i) / 23`  
 _Where x is Time.daysCount_
 
 **Occupations**  
@@ -17,14 +22,11 @@ _Where x is Time.daysCount_
 Criminals do not give a damn about the weather
 
 For all other professions, move departure closer to midday with respect to confidence, **an as of yet uncalculated variable that accounts for combat capabilities, party size, and other stuff. DEFINITELY UPDATE THIS WHEN IT'S ACTUALLY IMPLEMENTED.** Confidence modifier is given by:   
-`(((1-c)/3)(12 - 4cos((π x) / 182 + (5π) / 91)))/23`  
+`((1-c)/3(12-4cos((πx)/182+(5π)/91)))/23`  
 _Where c is confidence, a double between 0 and 1._  
 _Where x is Time.daysCount_  
 
 ***  
 
 **Current final departure time calculation is given by:**  
-`((2cos((π x) / 182 + (5π) / 91) + 6)/23) + i((12 - 4cos((π x) / 182 + (5π) / 91))/23) + (1-i)((((1-c)/3)(12 - 4cos((π x) / 182 + (5π) / 91)))/23)`  
-_Where x is Time.daysCount_  
-_Where c is confidence_  
-_Where i is illegitimate flag, 0 or 1_  
+`((2cos((π x) / 182 + (5π) / 91) + 6)/23) + i((12 - 4cos((π x) / 182 + (5π) / 91))/23) + (1-i)((((1-c)/3)(12 - 4cos((π x) / 182 + (5π) / 91)))/23)`   
