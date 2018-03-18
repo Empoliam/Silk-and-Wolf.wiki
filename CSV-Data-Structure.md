@@ -27,7 +27,7 @@ Column | Data Structure | Description | Access
 
 Column | Data Structure | Description | Access
 ---|---|---|--- 
-[0] | int | Unique ID | Universal
-[1] | String | First Name | Game
-[2] | String | Second Name | Game
+[0] | String | First Name | Game
+[1] | String | Second Name | Game
+[2] | int | Female Flag | Game
 [3] | int | Initial Town | Game
