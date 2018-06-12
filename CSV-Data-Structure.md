@@ -8,8 +8,7 @@ Column | Data Structure | Description | Access
 ---|---|---|---
 [0] | int | Unique ID, equivalent to primary list index | Universal 
 [1] | String | Name | Game
-[2] | int a;int b;...;int n | Connecting roads by id | Game
-[3] | int | Population | NPC Builder
+[2] | int | Population | NPC Builder
 
 ***
 
