@@ -6,7 +6,7 @@
 
 Column | Data Structure | Description | Access
 ---|---|---|---
-[0] | int | Unique ID, equivalent to primary list index | Universal 
+[0] | int | ID | Universal 
 [1] | String | Name | Game
 [2] | int | Population | NPC Builder
 
@@ -16,7 +16,7 @@ Column | Data Structure | Description | Access
 
 Column | Data Structure | Description | Access
 ---|---|---|--- 
-[0] | int | Unique ID | Universal
+[0] | int | ID | Universal
 [1] | String | Name | Game
 [2] | int a;int b | Road connects settlement id a to id b | Game
 [3] | int | Length, km | Game
@@ -26,7 +26,8 @@ Column | Data Structure | Description | Access
 
 Column | Data Structure | Description | Access
 ---|---|---|--- 
-[0] | String | First Name | Game
-[1] | String | Second Name | Game
-[2] | int | Female Flag | Game
-[3] | int | Initial Town | Game
+[0] | int | ID | Game
+[1] | String | First Name | Game
+[2] | String | Second Name | Game
+[3] | int | Female Flag | Game
+[4] | int | Initial Town | Game
